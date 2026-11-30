@@ -63,7 +63,7 @@ spec:
         /tmp/cosign initialize --mirror="$(params.TUF_URL)" --root="$(params.TUF_URL)/root.json"
 
         echo "Installing conforma..."
-        curl -sL https://github.com/conforma/cli/releases/download/v0.8.123/ec_linux_amd64 -o /tmp/ec
+        curl -sL https://github.com/conforma/cli/releases/download/v0.10.70/ec_linux_amd64 -o /tmp/ec
         chmod +x /tmp/ec
 
         cat > /tmp/policy.yaml <<'POLICY'
